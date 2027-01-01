@@ -1,0 +1,5 @@
+{
+"fill":{"solid":"srgb:0.81,0.82,0.84,1.00"},
+"groups":[{"layers":[{"image-name":"Panel.png","name":"Silver display","glass":false}],"shadow":{"kind":"neutral","opacity":0},"translucency":{"enabled":false,"value":0.5},"specular":false}],
+"supported-platforms":{"squares":"shared"}
+}
